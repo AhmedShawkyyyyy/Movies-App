@@ -16,7 +16,7 @@ const IMAGE_BASE_URL = "https://image.tmdb.org/t/p/w500";
 export default function Favorites({ navigation }) {
   const { favorites, toggleFavorite } = useContext(FavoritesContext);
   const [viewMode, setViewMode] = useState("grid");
-
+  // fake change
   const renderEmptyState = () => (
     <View style={styles.emptyContainer}>
       <View style={styles.emptyIconContainer}>
